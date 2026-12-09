@@ -1,0 +1,121 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+}
+.Homepage{
+  width: 100%;
+  height: 100%;
+   background: linear-gradient(
+    120deg,
+    #FAF5EC 0%,
+    #EADCC7 35%,
+    #D8C2A3 70%,
+    #C5A782 100%
+  ); 
+  /* background:black; */
+}
+.navbar{
+  height:12vh;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  justify-content:center;
+}
+ul{
+  list-style-type: none;
+  color: rgba(165, 42, 42, 0.651);
+  display: flex;
+  gap: 4vw;
+  font-size: 1.5vw;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-weight: 600;
+}
+.content {
+  width: 100%;
+  height: calc(100% - 12vh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.title {
+  margin-top: 10vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  width: 100%;
+  height: calc(100% - 12vh);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0px;
+}
+
+.title {
+  margin-top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title_name {
+  color: #5A3525;
+  font-size: 7vw;
+  font-family: Georgia, serif;
+  text-align: center;
+  margin: 0;
+}
+
+.logo {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo_img {
+  width: 500px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.explore {
+  display: flex;
+  justify-content: center;
+  margin-top: -30px;
+}
+
+.explore_btn {
+  margin-top:10px;
+  padding: 15px 40px;
+  background: #76543C;
+  color: #FAF5EC;
+  border: 2px solid #76543C;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.explore_btn:hover {
+  background: transparent;
+  color: #5A3525;
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(90, 53, 37, 0.2);
+}
