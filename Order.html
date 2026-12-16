@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Page</title>
+    <link rel="stylesheet" href="style_3.css">
+</head>
+<body>
+
+    <div class="order-container">
+        <h1>Complete Your Order</h1>
+
+        <img id="dressImage" width="250">
+
+        <h2 id="dressName"></h2>
+
+        <h3 id="dressPrice"></h3>
+
+        <form id="orderForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <textarea placeholder="Delivery Address" required></textarea>
+
+            <button type="submit">Place Order</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById("dressName").innerText =
+            localStorage.getItem("dressName");
+
+        document.getElementById("dressPrice").innerText =
+            "₹" + localStorage.getItem("dressPrice");
+
+        document.getElementById("dressImage").src =
+            localStorage.getItem("dressImage");
+
+        document.getElementById("orderForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            alert("Thank you! Your order has been submitted.");
+        });
+    </script>
+
+</body>
+</html>

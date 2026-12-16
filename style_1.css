@@ -79,6 +79,19 @@ h1 {
   margin-bottom:10px;
   transition: all 0.3s ease;
 }
+.order-btn {
+    margin-top: 12px;
+    padding: 10px 25px;
+    background-color: #5A3525;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
 
 /* Tablet */
 @media (max-width: 900px) {
