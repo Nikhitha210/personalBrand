@@ -4,5 +4,5 @@ function orderDress(name, price, image) {
     localStorage.setItem("dressPrice", price);
     localStorage.setItem("dressImage", image);
 
-    window.location.href = "order.html";
+    window.location.href = "Order.html";
 }
